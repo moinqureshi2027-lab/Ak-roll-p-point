@@ -8,7 +8,7 @@
     <title>AK Royal Pizza Point</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
     <style>
       :root{
         color-scheme: light dark;
@@ -118,7 +118,7 @@
         padding:20px 12px 18px;
       }
       /* Circular logo badge: round pizza with the shop name curved around it */
-      .hero-medal{position:relative;width:min(322px,100%);aspect-ratio:1/1;margin:0 auto}
+      .hero-medal{position:relative;width:min(430px,94%);aspect-ratio:1/1;margin:0 auto}
       .hero-pizza{
         position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
         width:63%;height:63%;object-fit:cover;border-radius:50%;
@@ -135,7 +135,13 @@
         font-family:"Poppins",sans-serif;font-weight:800;
         stroke:#5e4a08;stroke-width:.7px;paint-order:stroke;
       }
-      .hero-ring .ring-name{font-size:26.5px;letter-spacing:3px;fill:url(#ringGold)}
+      .hero-ring .ring-name{letter-spacing:1.2px;fill:url(#ringGold)}
+      /* "AK" — دکان کا نام: الگ خاص ڈسپلے فونٹ، سب سے موٹا اور بڑا */
+      .hero-ring .ring-ak{font-family:"Cinzel Decorative","Poppins",serif;font-weight:900;font-size:29px}
+      /* "ROYAL" — بولڈ، مین فونٹ میں */
+      .hero-ring .ring-royal{font-family:"Poppins",sans-serif;font-weight:800;font-size:23px}
+      /* "PIZZA POINT" — نارمل (ہلکا) وزن، مین فونٹ میں */
+      .hero-ring .ring-point{font-family:"Poppins",sans-serif;font-weight:400;font-size:19.5px}
       .hero-ring .ring-stars{font-size:16px;letter-spacing:9px;fill:var(--gold-light)}
       .hero-text{position:relative;padding:12px 18px 2px;text-align:center;color:#fff}
       .visually-hidden{
@@ -162,9 +168,9 @@
         animation:floaty 3.4s ease-in-out infinite;
         pointer-events:none;
       }
-      .hero-deco.d1{top:16px;inset-inline-start:16px}
-      .hero-deco.d2{top:64px;inset-inline-end:14px;font-size:36px;animation-delay:.7s}
-      .hero-deco.d3{top:118px;inset-inline-start:22px;font-size:30px;animation-delay:1.3s}
+      .hero-deco.d1{top:8px;inset-inline-start:8px;font-size:34px}
+      .hero-deco.d2{top:8px;inset-inline-end:8px;font-size:28px;animation-delay:.7s}
+      .hero-deco.d3{bottom:10px;inset-inline-start:10px;font-size:26px;animation-delay:1.3s}
       @keyframes floaty{
         0%,100%{transform:translateY(0) rotate(-10deg)}
         50%{transform:translateY(-9px) rotate(6deg)}
@@ -550,7 +556,7 @@
               </defs>
               <circle class="ring-circle" cx="150" cy="150" r="147" />
               <circle class="ring-circle inner" cx="150" cy="150" r="106" />
-              <text class="ring-name"><textPath href="#ringTop" startOffset="50%" text-anchor="middle">AK ROYAL PIZZA POINT</textPath></text>
+              <text class="ring-name"><textPath href="#ringTop" startOffset="50%" text-anchor="middle"><tspan class="ring-ak">AK</tspan><tspan class="ring-royal" dx="6">ROYAL</tspan><tspan class="ring-point" dx="6">PIZZA POINT</tspan></textPath></text>
               <text class="ring-stars"><textPath href="#ringBot" startOffset="50%" text-anchor="middle">★ ★ ★</textPath></text>
             </svg>
           </div>

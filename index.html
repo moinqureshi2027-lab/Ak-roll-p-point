@@ -115,10 +115,10 @@
           0 8px 0 rgba(30,0,0,.55),
           0 0 0 2px rgba(249,217,118,.35);
         transform:rotate(-.6deg);
-        padding:20px 12px 18px;
+        padding:14px 12px 12px;
       }
       /* Circular logo badge: round pizza with the shop name curved around it */
-      .hero-medal{position:relative;width:min(430px,94%);aspect-ratio:1/1;margin:0 auto}
+      .hero-medal{position:relative;width:min(430px,90%);aspect-ratio:1/1;margin:0 auto}
       .hero-pizza{
         position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
         width:63%;height:63%;object-fit:cover;border-radius:50%;
@@ -143,7 +143,7 @@
       /* "PIZZA POINT" — normal (light) weight, in the main font */
       .hero-ring .ring-point{font-family:"Poppins",sans-serif;font-weight:400;font-size:19.5px}
       .hero-ring .ring-stars{font-size:16px;letter-spacing:9px;fill:var(--gold-light)}
-      .hero-text{position:relative;padding:12px 18px 2px;text-align:center;color:#fff}
+      .hero-text{position:relative;padding:6px 18px 2px;text-align:center;color:#fff}
       .visually-hidden{
         position:absolute;width:1px;height:1px;margin:-1px;padding:0;
         overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
@@ -159,13 +159,13 @@
         margin-bottom:12px;
       }
       .hero-tag{
-        margin:8px 0 0;font-size:clamp(19px,5.4vw,24px);font-weight:700;line-height:1.4;
+        margin:4px 0 0;font-size:clamp(19px,5.4vw,24px);font-weight:700;line-height:1.4;
         color:#ffe9a8;text-shadow:0 2px 10px rgba(0,0,0,.75), 0 1px 0 rgba(61,0,0,.9);
       }
       /* ---------- Order Now (hero call-to-action) ---------- */
       .order-now-btn{
         position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;
-        margin-top:16px;min-height:60px;padding:12px 40px;
+        margin-top:10px;min-height:60px;padding:12px 40px;
         font-size:20px;font-weight:800;line-height:1.3;color:#ffe9a8;
         background:linear-gradient(180deg,var(--red-hi),var(--red) 55%,#5f0606);
         border:2px solid var(--gold);border-radius:999px;
@@ -178,6 +178,27 @@
         background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,0) 55%);
       }
       .order-now-btn:active{transform:translateY(5px);box-shadow:0 2px 0 var(--red-deep), 0 8px 14px rgba(0,0,0,.5)}
+      /* ---------- WhatsApp Channel (hero, below Order Now) ---------- */
+      .channel-btn{
+        position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;
+        margin-top:10px;min-height:54px;padding:10px 28px;text-decoration:none;
+        font-size:16.5px;font-weight:800;line-height:1.3;color:#fff;
+        background:linear-gradient(180deg,var(--green-hi),var(--green) 55%,#128a36);
+        border:2px solid #eafff0;border-radius:999px;
+        box-shadow:0 6px 0 var(--green-deep), 0 16px 26px rgba(0,0,0,.5), 0 2px 0 rgba(255,255,255,.55) inset;
+        text-shadow:0 1px 2px rgba(0,0,0,.35);
+        transition:transform .12s ease, box-shadow .12s ease;
+      }
+      .channel-btn::after{
+        content:"";position:absolute;inset:0;pointer-events:none;
+        background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,0) 55%);
+      }
+      .channel-btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--green-deep), 0 8px 14px rgba(0,0,0,.45)}
+      .channel-btn .wa-ic{width:24px;height:24px;flex:none}
+      .channel-link{
+        display:inline-block;margin-top:6px;color:#7dff9e;font-weight:700;font-size:14.5px;
+        text-decoration:underline;text-underline-offset:3px;
+      }
       .hero-deco{
         position:absolute;font-size:44px;line-height:1;z-index:2;
         filter:drop-shadow(0 8px 6px rgba(60,20,0,.45));
@@ -406,10 +427,10 @@
 
       /* ---------- Today's Special Offer ---------- */
       .offer-box{
-        position:relative;overflow:hidden;margin-top:22px;
+        position:relative;overflow:hidden;margin-top:16px;
         background:linear-gradient(150deg,var(--red-hi),var(--red-mid) 55%,#3d0000);
         border:3px solid var(--gold);border-radius:26px;color:#fff;
-        padding:20px 18px 18px;text-align:center;
+        padding:14px 18px 16px;text-align:center;
         box-shadow:0 7px 0 var(--red-deep), 0 20px 30px rgba(0,0,0,.5), 0 2px 0 rgba(255,215,0,.55) inset;
         transform:rotate(-.5deg);
       }
@@ -580,6 +601,11 @@
           <div class="hero-text">
             <p class="hero-tag">Fresh, Hot, Tasty, Spicy</p>
             <button type="button" class="order-now-btn" id="order-now-btn">🍕 Order Now</button>
+            <br />
+            <a class="channel-btn" href="https://whatsapp.com/channel/0029VbDLzUM72WTyXvr9u62N" target="_blank" rel="noopener">
+              <svg class="wa-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.43 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+              Join Our WhatsApp Channel
+            </a>
           </div>
         </div>
       </div>
@@ -680,6 +706,7 @@
           <div class="fname">AK Royal Pizza Point</div>
           <div>Add your items to the cart and send your order on WhatsApp</div>
           <div>Call / WhatsApp: <span style="font-family:'Poppins',sans-serif;font-weight:700">0329-2620144</span></div>
+          <div><a class="channel-link" href="https://whatsapp.com/channel/0029VbDLzUM72WTyXvr9u62N" target="_blank" rel="noopener">📢 Join Our WhatsApp Channel</a></div>
         </footer>
       </div>
     </main>
